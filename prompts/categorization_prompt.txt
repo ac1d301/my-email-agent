@@ -1,0 +1,3 @@
+Categorize emails into: Important, Newsletter, Spam, To-Do.
+To-Do emails must include a direct request requiring user action.
+Respond in JSON: { "category": "<value>" }

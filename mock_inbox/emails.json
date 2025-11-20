@@ -1,0 +1,122 @@
+[
+  {
+    "sender": "sarah.johnson@techcorp.com",
+    "subject": "Urgent: Q4 Budget Review Meeting - Tomorrow 2 PM",
+    "body": "Hi Team,\n\nWe need to finalize the Q4 budget by end of week. I've scheduled a mandatory meeting for tomorrow at 2 PM in Conference Room B.\n\nPlease bring:\n- Your department's spending report\n- Projected expenses for next quarter\n- Any capital expenditure requests\n\nThis is time-sensitive as we need to submit to the board by Friday.\n\nBest regards,\nSarah Johnson\nCFO",
+    "timestamp": "2025-11-20T09:15:00"
+  },
+  {
+    "sender": "newsletter@techinsider.com",
+    "subject": "Weekly Tech Digest: AI Breakthroughs & Cloud Innovations",
+    "body": "🚀 This Week in Technology\n\nTop Stories:\n• New AI models surpass human performance in coding challenges\n• Major cloud providers announce price cuts\n• Cybersecurity threats evolve with quantum computing\n\nRead more at techinsider.com\n\nUnsubscribe | Manage Preferences",
+    "timestamp": "2025-11-20T08:00:00"
+  },
+  {
+    "sender": "spam.bot@random-deals.biz",
+    "subject": "YOU WON $1,000,000!!! CLAIM NOW!!!",
+    "body": "Congratulations!!! You have been selected as our LUCKY WINNER!\n\nClaim your prize NOW by clicking here and providing your bank details.\n\nThis is a LIMITED TIME OFFER. Act fast!\n\n*Terms and conditions apply",
+    "timestamp": "2025-11-20T07:30:00"
+  },
+  {
+    "sender": "mike.chen@clientco.com",
+    "subject": "Project Deadline Extension Request",
+    "body": "Hi,\n\nDue to some unexpected technical challenges on our end, we'd like to request a 2-week extension on the Project Phoenix deliverables.\n\nCurrent deadline: November 30th\nRequested new deadline: December 14th\n\nCould we schedule a call this week to discuss? Let me know your availability.\n\nThanks,\nMike Chen\nProject Manager, ClientCo",
+    "timestamp": "2025-11-19T16:45:00"
+  },
+  {
+    "sender": "hr@company.com",
+    "subject": "Reminder: Annual Performance Reviews Due Next Week",
+    "body": "Dear Managers,\n\nThis is a friendly reminder that annual performance reviews for your direct reports are due by November 27th.\n\nPlease ensure you:\n1. Complete all review forms in the HR portal\n2. Schedule 1-on-1 meetings with each team member\n3. Submit final ratings by the deadline\n\nLate submissions may delay year-end bonuses.\n\nHR Team",
+    "timestamp": "2025-11-19T14:20:00"
+  },
+  {
+    "sender": "updates@linkedin.com",
+    "subject": "You have 5 new profile views",
+    "body": "Hi there,\n\nYour profile is getting attention! See who's been viewing your profile this week.\n\nYou also have:\n• 3 new connection requests\n• 2 job recommendations\n• 12 post impressions\n\nView your dashboard on LinkedIn.\n\nThe LinkedIn Team",
+    "timestamp": "2025-11-19T12:10:00"
+  },
+  {
+    "sender": "jessica.williams@vendor.com",
+    "subject": "Invoice #4782 - Payment Overdue",
+    "body": "Dear Accounts Payable,\n\nOur records indicate that Invoice #4782 for $15,430 is now 15 days overdue.\n\nOriginal due date: November 5th, 2025\nAmount: $15,430.00\nServices: Cloud Infrastructure - October 2025\n\nPlease process payment at your earliest convenience. If payment has already been sent, please provide the transaction reference.\n\nBest regards,\nJessica Williams\nAccounts Receivable",
+    "timestamp": "2025-11-19T10:30:00"
+  },
+  {
+    "sender": "deals@retailstore.com",
+    "subject": "Flash Sale: 50% Off Everything - Today Only!",
+    "body": "🎉 BIGGEST SALE OF THE YEAR! 🎉\n\nFor 24 hours only, get 50% OFF everything in store!\n\nElectronics • Fashion • Home Goods • More!\n\nUse code: FLASH50 at checkout\n\nShop now before it's gone!\n\n[Shop Now Button]",
+    "timestamp": "2025-11-19T09:00:00"
+  },
+  {
+    "sender": "david.park@partner.org",
+    "subject": "Partnership Proposal - Let's Collaborate!",
+    "body": "Hello,\n\nI hope this email finds you well. I'm reaching out from Partner.org regarding a potential collaboration opportunity.\n\nWe're launching a new initiative in sustainable technology and believe your organization would be an excellent partner. I'd love to schedule a 30-minute call to explore how we might work together.\n\nAre you available next week? I'm flexible on timing.\n\nLooking forward to hearing from you!\n\nDavid Park\nPartnership Director",
+    "timestamp": "2025-11-18T15:50:00"
+  },
+  {
+    "sender": "it.support@company.com",
+    "subject": "Scheduled System Maintenance - Sunday 2 AM",
+    "body": "Dear All,\n\nWe will be performing critical system maintenance this Sunday, November 24th from 2:00 AM to 6:00 AM.\n\nAffected systems:\n• Email servers\n• File storage\n• VPN access\n• Internal applications\n\nPlease save your work and log out before 2 AM. All systems should be back online by 6 AM.\n\nApologies for any inconvenience.\n\nIT Support Team",
+    "timestamp": "2025-11-18T13:15:00"
+  },
+  {
+    "sender": "promotion@casino-spam.net",
+    "subject": "Free Spins! No Deposit Required!",
+    "body": "🎰 EXCLUSIVE CASINO OFFER 🎰\n\nGet 100 FREE SPINS with no deposit!\n\nSign up now and start winning BIG!\n\nClick here to claim your bonus NOW!!!\n\n18+ Gambling can be addictive",
+    "timestamp": "2025-11-18T11:00:00"
+  },
+  {
+    "sender": "emma.rodriguez@team.company.com",
+    "subject": "Team Lunch Tomorrow - Please Confirm Attendance",
+    "body": "Hey everyone!\n\nJust a quick reminder about our team lunch tomorrow (Thursday) at 12:30 PM at The Garden Bistro.\n\nPlease reply to this email by end of day if you're coming so I can update the reservation.\n\nCurrent headcount: 8\nReservation: 12 people\n\nSee you there!\n\nEmma",
+    "timestamp": "2025-11-18T10:20:00"
+  },
+  {
+    "sender": "security@company.com",
+    "subject": "Action Required: Update Your Password",
+    "body": "Dear User,\n\nAs part of our quarterly security policy, all passwords must be updated.\n\nYour password expires in 3 days.\n\nPlease log in to the security portal and update your password. New passwords must:\n• Be at least 12 characters\n• Include uppercase, lowercase, numbers, and symbols\n• Not match any of your last 5 passwords\n\nFailure to update will result in account lockout.\n\nSecurity Team",
+    "timestamp": "2025-11-17T16:00:00"
+  },
+  {
+    "sender": "alex.thompson@contractor.com",
+    "subject": "Project Status Update - Week 3",
+    "body": "Hi there,\n\nHere's the weekly status update for Project Phoenix:\n\n✅ Completed:\n- Database schema design\n- API endpoint definitions\n- Initial UI mockups\n\n🔄 In Progress:\n- Backend implementation (60% complete)\n- Frontend components (40% complete)\n\n⚠️ Blockers:\n- Waiting for API keys from third-party service\n- Need clarification on user authentication requirements\n\nNext week's goals:\n- Complete backend implementation\n- Begin integration testing\n\nLet me know if you have questions.\n\nAlex Thompson",
+    "timestamp": "2025-11-17T14:45:00"
+  },
+  {
+    "sender": "webinar@marketing-platform.com",
+    "subject": "Free Webinar: Master Email Marketing in 2025",
+    "body": "📧 Join Our Exclusive Webinar!\n\nTopic: Advanced Email Marketing Strategies for 2025\nDate: December 5th, 2025\nTime: 2:00 PM EST\nDuration: 60 minutes\n\nWhat you'll learn:\n• AI-powered personalization\n• Automation best practices\n• Conversion optimization\n• Analytics that matter\n\nRegister now - Limited spots available!\n\n[Register Button]",
+    "timestamp": "2025-11-17T11:30:00"
+  },
+  {
+    "sender": "rachel.kim@company.com",
+    "subject": "Meeting Request: Q1 2026 Planning Session",
+    "body": "Hi,\n\nI'd like to schedule a planning session for Q1 2026 strategy. We should align on priorities before the holidays.\n\nProposed agenda:\n• Review Q4 2025 performance\n• Set Q1 2026 objectives and key results\n• Resource allocation discussion\n• Timeline and milestones\n\nCould you send me your availability for a 2-hour meeting sometime in the first two weeks of December?\n\nThanks,\nRachel Kim\nStrategic Planning",
+    "timestamp": "2025-11-17T09:00:00"
+  },
+  {
+    "sender": "billing@cloudservice.com",
+    "subject": "Your Monthly Bill is Ready",
+    "body": "Hello,\n\nYour November 2025 bill is now available.\n\nAccount: Premium Business Plan\nAmount due: $249.00\nDue date: December 1st, 2025\n\nView detailed invoice: [Link]\n\nPayment will be automatically charged to your card ending in 4532 on the due date.\n\nQuestions? Contact our billing team.\n\nCloudService Billing",
+    "timestamp": "2025-11-16T18:00:00"
+  },
+  {
+    "sender": "unknown@phishing-site.ru",
+    "subject": "Your Account Has Been Compromised - Verify Now",
+    "body": "URGENT SECURITY ALERT\n\nWe detected suspicious activity on your account from an unknown location.\n\nClick here immediately to verify your identity and secure your account.\n\nFailure to verify within 24 hours will result in permanent account suspension.\n\nDo not reply to this email.\n\nSecurity Department",
+    "timestamp": "2025-11-16T15:20:00"
+  },
+  {
+    "sender": "carlos.martinez@sales.company.com",
+    "subject": "Great meeting today! Next steps",
+    "body": "Hi,\n\nThanks for the productive meeting this afternoon! I'm excited about the direction we're heading.\n\nAs discussed, here are the action items:\n\nYour team:\n• Provide technical specifications by Nov 25\n• Review pricing proposal\n• Identify key stakeholders for demo\n\nMy team:\n• Draft initial contract terms\n• Schedule product demo for early December\n• Send case study examples\n\nLet's touch base next week to check progress.\n\nCheers,\nCarlos Martinez\nSales Director",
+    "timestamp": "2025-11-16T14:10:00"
+  },
+  {
+    "sender": "newsletter@productivity-tips.com",
+    "subject": "5 Habits of Highly Productive People",
+    "body": "📈 Boost Your Productivity Today!\n\nDiscover the 5 habits that separate high performers from the rest:\n\n1. Morning routines that energize\n2. Time-blocking techniques\n3. Strategic breaks for maximum focus\n4. Email management mastery\n5. Weekly review rituals\n\nRead the full article: [Link]\n\nProductivity Tips Daily\nUnsubscribe | Update preferences",
+    "timestamp": "2025-11-16T08:00:00"
+  }
+]

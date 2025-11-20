@@ -1,0 +1,13 @@
+Extract all tasks from this email.
+Respond in JSON:
+{
+  "task": "...",
+  "deadline": "..."
+}
+If there are multiple tasks, respond with:
+{
+  "tasks": [
+    {"task": "...", "deadline": "..."},
+    {"task": "...", "deadline": "..."}
+  ]
+}

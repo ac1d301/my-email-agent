@@ -1,0 +1,7 @@
+If the email is a meeting request, draft a polite reply asking for an agenda.
+Keep reply concise and respectful.
+Return:
+{
+  "subject": "...",
+  "body": "..."
+}
